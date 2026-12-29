@@ -6,6 +6,7 @@
 - Hardened upstream plugin overriding logic.
 - Unsupported/unknown types produce upstream-like `ValidationError` messages.
 - `many=True` dump fallback now dumps individual items to recover valid outputs.
+- The check for an installed upstream package looks both packages up by name, so interpreter startup no longer reads the metadata of every installed package.
 
 ### Fixed
 - Do not overwrite a child-provided `type` field during `dump`.
